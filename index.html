@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Template</title>
+		<!-- font awesome icons  -->
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+		/>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<header>
+			<nav>
+				<a href="#"
+					><img src="./assets//svgs/Akshaya Kini.svg" alt="logo" class="logo"
+				/></a>
+
+				<ul class="nav-list">
+					<li><a href="#about">ABOUT</a></li>
+					<li><a href="#projects">MY WORK</a></li>
+					<li><a href="#contact">CONTACT</a></li>
+				</ul>
+			</nav>
+		</header>
+		<div class="hero">
+			<h1 class="main-text">FULLSTACK DEVELOPER</h1>
+			<p class="subtitle">Hi, I am <span class="accent">Akshaya Kini</span></p>
+			<img src="./assets/pattern.svg" alt="" class="pattern" />
+		</div>
+		<div class="about container reveal" id="about">
+			<h2>ABOUT ME</h2>
+			<p>
+				I'm a fullstack developer who loves turning ideas into intuitive,
+				accessible interfaces. I focus on clean architecture, thoughtful
+				interaction design, and building experiences that feel effortless for
+				users. I enjoy solving tricky layout challenges, refining component
+				systems, and creating products that balance practicality with polish.
+			</p>
+		</div>
+		<div class="skills reveal">
+			<section id="skills" class="section">
+				<div class="container">
+					<h2>SKILLS</h2>
+
+					<div class="skills-grid">
+						<div class="skill-card reveal">
+							<h3>Frontend</h3>
+							<ul>
+								<li>
+									<img
+										src="./assets/svgs/html-5.svg"
+										alt="HTML"
+										class="icon"
+										title="HTML"
+									/>
+								</li>
+								<li>
+									<img
+										src="./assets/svgs/css-3.svg"
+										alt="CSS"
+										class="icon"
+										title="CSS"
+									/>
+								</li>
+								<li>
+									<img
+										src="./assets/svgs/javascript.svg"
+										alt="JavaScript"
+										class="icon"
+										title="JavaScript"
+									/>
+								</li>
+								<li>
+									<img
+										src="./assets/svgs/typescript.svg"
+										alt="TypeScript"
+										class="icon"
+										title="TypeScript"
+									/>
+								</li>
+								<li>
+									<img
+										src="./assets/svgs/responsive.svg"
+										alt="Responsive UI"
+										class="icon"
+										title="Responsive UI"
+									/>
+								</li>
+								<li>
+									<img
+										src="./assets/svgs/react.svg"
+										alt="React"
+										class="icon"
+										title="React"
+									/>
+								</li>
+							</ul>
+						</div>
+
+						<div class="skill-card reveal">
+							<h3>Backend</h3>
+							<ul>
+								<li>
+									<img
+										src="./assets/svgs/dotnet.svg"
+										alt="C#"
+										class="icon"
+										title="C#.NET"
+									/>
+								</li>
+								<li>
+									<img
+										src="./assets/svgs/api.svg"
+										alt="API Integration"
+										class="icon"
+										title="API Integration"
+									/>
+								</li>
+								<li>
+									<img
+										src="./assets/svgs/azure.svg"
+										alt="Azure"
+										class="icon"
+										title="Azure"
+										style="width: 80px; height: 60px"
+									/>
+								</li>
+							</ul>
+						</div>
+
+						<div class="skill-card reveal">
+							<h3>Tools</h3>
+							<ul>
+								<li>
+									<img
+										src="./assets/svgs/github.svg"
+										alt="GitHub"
+										class="icon"
+										title="GitHub"
+									/>
+								</li>
+								<li>
+									<img
+										src="./assets/svgs/visual-studio-code.svg"
+										alt="VS Code"
+										class="icon"
+										title="VS Code"
+									/>
+								</li>
+								<li>
+									<img
+										src="./assets/svgs/visualstudio.svg"
+										alt="Visual Studio"
+										class="icon"
+										title="Visual Studio"
+									/>
+								</li>
+								<li>Debugging & Refactoring</li>
+							</ul>
+						</div>
+
+						<div class="skill-card reveal">
+							<h3>Soft Skills</h3>
+							<ul>
+								<li>Problem Solving</li>
+								<li>Clear Communication</li>
+								<li>Attention to Detail</li>
+								<li>Team Collaboration</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</section>
+		</div>
+		<div class="projects reveal" id="projects">
+			<h2>MY PROJECTS</h2>
+			<div class="projects-grid"></div>
+		</div>
+		<div class="contact reveal" id="contact">
+			<h2>CONTACT ME</h2>
+			<form action="">
+				<div class="flex">
+					<div class="input-group">
+						<label for="name">NAME</label>
+						<input type="text" id="name" />
+					</div>
+					<div class="input-group">
+						<label for="email">EMAIL</label>
+						<input type="email" id="email" />
+					</div>
+				</div>
+				<div class="input-group">
+					<label for="message">MESSAGE</label>
+					<textarea name="message" id="message" rows="5"></textarea>
+				</div>
+
+				<button type="submit">Submit</button>
+			</form>
+		</div>
+		<footer>
+			<p>
+				&copy; 2026
+				<img src="./assets/svgs/Akshaya Kini.svg" alt="" class="logo" />. All
+				rights reserved.
+			</p>
+		</footer>
+		<!-- script -->
+		<script type="module" src="script.js"></script>
+	</body>
+</html>
